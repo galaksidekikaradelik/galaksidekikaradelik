@@ -111,7 +111,3 @@ A restaurant-style website with an elegant and user-friendly design.
 </p>
 
 ---
-
-<p align="center">
-  <i>Always learning, always building, always improving. 🚀</i>
-</p>
