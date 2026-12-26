@@ -118,8 +118,8 @@ I enjoy transforming ideas into real-world digital products, exploring new techn
 ## GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=galaksidekikaradelik&show_icons=true&theme=transparent&hide_border=true&title_color=6BC14C&icon_color=88C749&text_color=9CA3AF" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=galaksidekikaradelik&layout=compact&theme=transparent&hide_border=true&title_color=6BC14C&text_color=9CA3AF" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub Stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Top Languages" />
 </p>
 
 <p align="center">
